@@ -1,0 +1,16 @@
+# Runtime logs (contain local paths & timestamps)
+*.log
+WisprFlowCleaner_*.log
+WisprFlowCleanup_*.log
+
+# Local personal audit reports & working notes
+*-report.md
+*-plan.md
+wispr-flow-cleanup-*.md
+
+# Windows / Editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.tmp
